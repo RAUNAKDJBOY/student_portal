@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure Admin Portal</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #121212;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #fff;
+    }
+
+    .login-container {
+      background: #1e1e1e;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+      width: 350px;
+      text-align: center;
+    }
+
+    .icon {
+      background: #ff4d4d;
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 15px;
+      font-size: 32px;
+    }
+
+    .secure-text {
+      margin-bottom: 20px;
+    }
+
+    .secure-text h2 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    .secure-text p {
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    .badge {
+      background: #0f0;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      margin-bottom: 20px;
+      display: inline-block;
+      color: #000;
+      font-weight: bold;
+    }
+
+    .form-group {
+      text-align: left;
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: none;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      background: #007bff;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .btn:hover {
+      background: #0056b3;
+    }
+
+    .options {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 10px;
+      font-size: 13px;
+    }
+
+    .options a {
+      color: #1e90ff;
+      text-decoration: none;
+    }
+
+    .options a:hover {
+      text-decoration: underline;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="login-container">
+    <div class="icon">🔒</div>
+    <div class="secure-text">
+      <h2>Secure Admin Portal</h2>
+      <p>Academia Authenticity Validator System</p>
+    </div>
+    <div class="badge">🔒 256-bit Encrypted Connection</div>
+    
+    <form>
+      <div class="form-group">
+        <label>Admin ID / Username</label>
+        <input type="text" placeholder="Enter your admin ID" required>
+      </div>
+
+      <div class="form-group">
+        <label>Secure Password</label>
+        <input type="password" placeholder="Enter your password" required>
+      </div>
+
+      <button type="submit" class="btn">Secure Login</button>
+
+      <div class="options">
+        <label><input type="checkbox"> Remember this device</label>
+        <a href="#">Forgot Password?</a>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
